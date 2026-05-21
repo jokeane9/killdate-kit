@@ -8,30 +8,39 @@
 
 Subscriber counts are estimates as of mid-2026 unless noted. "Faceless" means screen + voiceover only.
 
-| # | Channel | Subs (est.) | Started focus | Format | Sub-niche owned | Backend monetization | Cadence |
-|---|---|---|---|---|---|---|---|
-| 1 | [IndyDevDan](https://www.youtube.com/@indydevdan) | ~127K | 2023 late | Faceless screen | Agentic engineering patterns, "principled AI coding" | [agenticengineer.com](https://agenticengineer.com/principled-ai-coding) paid courses | 2–3/wk |
-| 2 | [Cole Medin](https://www.youtube.com/@ColeMedin) | ~204K | 2023 | Face + screen | End-to-end agent builds (n8n, LangGraph, Agents SDK) | Dynamous community + Agentic Coding Course | 3–4/wk |
-| 3 | [AI Jason (Zhou)](https://www.youtube.com/@AIJasonZ) | ~200K | 2023 | Face + screen | LLM app/agent builds, founder-flavored | superdesign.dev (product), occasional sponsors | 1/wk |
-| 4 | [Riley Brown](https://www.youtube.com/@rileybrownai) | ~221K | 2024 | Face + screen | "Vibe coding" with Cursor/Replit for non-engineers | VibeCode community, paid cohorts | 3–5/wk |
-| 5 | [Matthew Berman](https://www.youtube.com/@matthew_berman) | ~530K | 2023 | Face on cam | AI news + agentic coding tool reviews | Forward Future newsletter/sponsors | 5–6/wk |
-| 6 | [Greg Isenberg](https://www.youtube.com/@GregIsenberg/) | ~500K+ | 2023 | Face on cam, podcast | "Build a startup with AI" framing, Cursor demos | Late Checkout agency, paid community | 4/wk |
-| 7 | [Chris Raroque](https://www.youtube.com/@raroque/videos) | ~75K | 2024 | Face + screen | Solo dev, multi-agent workflow ("6 agents at once") | Indie apps + aloa.co consulting | 1/wk |
-| 8 | [Yifan — Beyond the Hype](https://www.youtube.com/@YifanBTH) | ~50K (est.) | 2024 | Faceless screen | Skeptical/architectural takes on agentic systems | Newsletter, light sponsors | 1–2/wk |
-| 9 | [Avthar Sewrathan](https://www.youtube.com/@avthars) | ~10–15K | 2024 | Face + screen | Claude Code/Codex deep tutorials | [Maven cohort](https://maven.com/alpha-clarity/ship-with-claude-code-replit) | 1/wk |
-| 10 | [Sean Kochel](https://www.youtube.com/@iamseankochel) | ~30–50K (est.) | 2024 | Face + screen | Claude Code "toolkits" for non-engineer builders | Paid community / SaaS | 2/wk |
-| 11 | [Volo Builds](https://www.youtube.com/@VoloBuilds) | ~50–80K (est.) | 2024 | Faceless screen | Cursor workflow tutorials | Open-source templates, sponsors | 1/wk |
-| 12 | Corbin Brown | ~160K | 2024 | Face + screen | Step-by-step Cursor/Claude for builders | Course/community | 2–3/wk |
-| 13 | [David Ondrej](https://www.youtube.com/@DavidOndrej) | ~300K+ | 2023 | Face on cam | "Build AI startups" w/ Claude, Cursor | Paid community (Planet AI) | 2–3/wk |
-| 14 | [AI Foundations (Drake Surach)](https://www.youtube.com/@AI-Foundations) | ~150K+ (est.) | 2023 | Face on cam | Vibe coding + automation for entrepreneurs | Paid community / course | 2/wk |
-| 15 | [Nate Herk](https://www.youtube.com/@nateherk) | ~600K | 2023 | Face + screen | n8n + Claude Code for AI automation | Paid community | 3–4/wk |
-| 16 | [Hamel Husain](https://www.youtube.com/@hamelhusain7140) | ~10K | 2024 | Mixed (talks) | AI evals + production discipline | Paid cohort (Maven) — sold out repeatedly | sparse |
-| 17 | The Algorithm | ~30–60K (est.) | 2024 | Faceless screen | Claude Code project walkthroughs, prompting logic | Sponsors | 1–2/wk |
-| 18 | [ThePrimeagen](https://www.youtube.com/c/theprimeagen) | ~800K+ | n/a (broader dev) | Face on cam, reacts | Skeptical/contrarian on agentic coding | Frontend Masters, Twitch | daily |
-| 19 | [LangChain](https://www.youtube.com/@LangChain) | ~100K+ | 2023 | Mixed | Official agent-framework tutorials | LangSmith/LangGraph SaaS | 2–3/wk |
-| 20 | [Anthropic / Claude](https://www.youtube.com/@claude) | ~150K+ | 2024 | Mixed | First-party Claude Code content (Boris Cherny appearances) | Product | 1–2/wk |
+**Revenue methodology:** Low / Mid / High are estimated **annual revenue at current state** in USD, based on subscriber count × visible monetization mechanism × conversion rate bands (0.2% / 0.5% / 1.5% lifetime sub → buyer), adjusted for visible product price points, funnel sophistication, and years in market. **These are educated guesses, not verified figures**, except where the creator publicly posts revenue (Hamel's Maven cohorts have publicly disclosed seat counts; everything else is inferred). Treat as directional, not authoritative. Variance between Low and High is intentionally large (3–5x) because it actually is that uncertain.
 
-**Read of the chart:** Top tier by subs is dominated by face-on builder-style creators (Cole Medin, Riley Brown, Nate Herk, David Ondrej). The respected technical tier splits between IndyDevDan (faceless, methodology-lean), Hamel Husain (small channel, large course revenue), and the Anthropic/LangChain official channels. **Face-on creators dominate the volume chart; faceless creators dominate the credibility chart.**
+| # | Channel | Subs (est.) | Started | Format | Sub-niche | Monetization | Cadence | Low rev | Mid rev | High rev |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | [IndyDevDan](https://www.youtube.com/@indydevdan) | ~127K | late 2023 | Faceless | Agentic patterns, "principled AI coding" | [agenticengineer.com](https://agenticengineer.com/principled-ai-coding) — 2 courses @ $299 | 2–3/wk | $40K | $120K | $300K |
+| 2 | [Cole Medin](https://www.youtube.com/@ColeMedin) | ~204K | 2023 | Face + screen | End-to-end agent builds | Dynamous community ($50/mo) + course | 3–4/wk | $150K | $400K | $1M |
+| 3 | [AI Jason](https://www.youtube.com/@AIJasonZ) | ~200K | 2023 | Face + screen | LLM/agent builds, founder-flavored | superdesign.dev (product), sponsors | 1/wk | $80K | $250K | $600K |
+| 4 | [Riley Brown](https://www.youtube.com/@rileybrownai) | ~221K | 2024 | Face + screen | "Vibe coding" w/ Cursor/Replit | VibeCode community, paid cohorts | 3–5/wk | $150K | $400K | $1M |
+| 5 | [Matthew Berman](https://www.youtube.com/@matthew_berman) | ~530K | 2023 | Face | AI news + agentic tool reviews | Forward Future newsletter, sponsors | 5–6/wk | $300K | $800K | $2M |
+| 6 | [Greg Isenberg](https://www.youtube.com/@GregIsenberg/) | ~500K+ | 2023 | Face, podcast | "Build a startup with AI" | Late Checkout agency + community | 4/wk | $1M | $3M | $8M |
+| 7 | [Chris Raroque](https://www.youtube.com/@raroque/videos) | ~75K | 2024 | Face + screen | Multi-agent workflow ("6 agents at once") | Indie apps + aloa.co consulting | 1/wk | $80K | $250K | $500K |
+| 8 | [Yifan BTH](https://www.youtube.com/@YifanBTH) | ~50K | 2024 | Faceless | Skeptical/architectural takes | Newsletter, light sponsors | 1–2/wk | $15K | $50K | $150K |
+| 9 | [Avthar Sewrathan](https://www.youtube.com/@avthars) | ~10–15K | 2024 | Face + screen | Claude Code/Codex tutorials | [Maven cohort](https://maven.com/alpha-clarity/ship-with-claude-code-replit) ($2K+/seat) | 1/wk | $50K | $150K | $400K |
+| 10 | [Sean Kochel](https://www.youtube.com/@iamseankochel) | ~30–50K | 2024 | Face + screen | Claude Code "toolkits" for non-engineers | Community / SaaS | 2/wk | $50K | $150K | $400K |
+| 11 | [Volo Builds](https://www.youtube.com/@VoloBuilds) | ~50–80K | 2024 | Faceless | Cursor workflow tutorials | OSS templates, sponsors | 1/wk | $30K | $100K | $250K |
+| 12 | Corbin Brown | ~160K | 2024 | Face + screen | Step-by-step Cursor/Claude | Course/community | 2–3/wk | $100K | $300K | $600K |
+| 13 | [David Ondrej](https://www.youtube.com/@DavidOndrej) | ~300K+ | 2023 | Face | "Build AI startups" w/ Claude | Planet AI community | 2–3/wk | $300K | $800K | $2M |
+| 14 | [AI Foundations (Drake Surach)](https://www.youtube.com/@AI-Foundations) | ~150K+ | 2023 | Face | Vibe coding + automation for entrepreneurs | Community / course | 2/wk | $150K | $400K | $1M |
+| 15 | [Nate Herk](https://www.youtube.com/@nateherk) | ~600K | 2023 | Face + screen | n8n + Claude Code automation | Paid community | 3–4/wk | $500K | $1.5M | $3M |
+| 16 | [Hamel Husain](https://www.youtube.com/@hamelhusain7140) | ~10K | 2024 | Mixed (talks) | AI evals + production discipline | Maven cohort, sold out repeatedly | sparse | $800K | $2M | $3M |
+| 17 | The Algorithm | ~30–60K | 2024 | Faceless | Claude Code walkthroughs, prompting | Sponsors | 1–2/wk | $10K | $50K | $150K |
+| 18 | [ThePrimeagen](https://www.youtube.com/c/theprimeagen) | ~800K+ | n/a (broader dev) | Face, reacts | Skeptical/contrarian on agentic coding | Frontend Masters + Twitch | daily | $500K | $1.2M | $2.5M |
+| 19 | [LangChain](https://www.youtube.com/@LangChain) | ~100K+ | 2023 | Mixed | Official agent-framework tutorials | LangSmith/LangGraph SaaS | 2–3/wk | corporate | corporate | corporate |
+| 20 | [Anthropic / Claude](https://www.youtube.com/@claude) | ~150K+ | 2024 | Mixed | First-party Claude Code content | Product | 1–2/wk | corporate | corporate | corporate |
+
+**Read of the chart:**
+
+- Top revenue is dominated by **community-subscription operators** (Nate Herk, David Ondrej, Cole Medin, Riley Brown), not pure course-sellers. Recurring monthly beats one-time at scale.
+- **Hamel Husain proves that small channel + premium price point is the highest-margin play.** ~10K subs, $2K+/seat cohorts, mid-est revenue ~$2M/yr. Subs don't matter — buyer LTV does.
+- **Greg Isenberg is the outlier** — his revenue isn't really from the channel. Late Checkout (his agency) is the engine; the channel is lead-gen for that.
+- **IndyDevDan's mid-est $120K/yr** is the most realistic benchmark for a faceless solo creator at ~130K subs running the one-time-course model. Cole-scale ($400K+/yr) requires either community recurring revenue or much higher conversion.
+- Face-on builders dominate the volume chart; faceless creators dominate the credibility chart.
+- **Most channels at the "successful" tier (50K+ subs) are clearing $100K–$500K/yr at the mid estimate.** That's the realistic ceiling for solo, faceless, course-led at month 18–24.
 
 ---
 
